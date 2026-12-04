@@ -90,6 +90,7 @@ cd ~/agent-workflow-starter && ./uninstall.sh
 - [docs/cross-review.md](docs/cross-review.md)：交叉复核怎么跑、三个坑、怎么判复核意见、什么时候停
 - [docs/principles.md](docs/principles.md)：为什么多家互审能压幻觉，边界在哪
 - [docs/dont-copy.md](docs/dont-copy.md)：原工作流里还有哪些东西没放进来，只讲思路
+- [docs/security-checklist.md](docs/security-checklist.md)：本机暴露面五项自查，可以直接交给 agent 去跑
 - [docs/windows.md](docs/windows.md)：Windows（未验证）
 
 ## 已知限制
