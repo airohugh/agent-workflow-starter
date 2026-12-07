@@ -91,6 +91,7 @@ cd ~/agent-workflow-starter && ./uninstall.sh
 - [docs/principles.md](docs/principles.md)：为什么多家互审能压幻觉，边界在哪
 - [docs/dont-copy.md](docs/dont-copy.md)：原工作流里还有哪些东西没放进来，只讲思路
 - [docs/security-checklist.md](docs/security-checklist.md)：本机暴露面五项自查，可以直接交给 agent 去跑
+- [docs/when-ai-declines.md](docs/when-ai-declines.md)：AI 只做一部分时，怎么让它把没做的交代清楚、以后还能接上
 - [docs/windows.md](docs/windows.md)：Windows（未验证）
 
 ## 已知限制
